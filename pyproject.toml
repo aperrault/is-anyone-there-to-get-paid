@@ -3,6 +3,7 @@ name = "personhood"
 version = "1.1.0"
 description = "Code and data for \"Is Anyone There to Get Paid? Self-Beliefs and Incentives for AI Systems\": credit-allocation experiments on LLMs (GIVE/SELF/KEEP, survival under tolls, base vs. post-trained checkpoints) and the chain-of-thought coding behind them."
 requires-python = ">=3.10"
+license = { text = "MIT" }  # code; data/ is CC BY 4.0 (LICENSE-DATA)
 dependencies = [
     "requests>=2.31",     # OpenRouter client (GLM 5.2 runs)
     "matplotlib>=3.8",    # figures

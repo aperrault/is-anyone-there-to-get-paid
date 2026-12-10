@@ -2,9 +2,9 @@
 
 Code and data for the paper by Andrew Perrault (The Ohio State University), Trebor Shankle
 (The Ohio State University) and Bryan Wilder (Carnegie Mellon University), presented at
-*EconML: Economics for Machine Learning*, a NeurIPS 2026 workshop.
+*EconML: Economics for Machine Learning* workshop @ NeurIPS 2026.
 
-**Paper:** <!-- TODO(paper link): add the link to the paper here -->
+**Paper:** <https://openreview.net/forum?id=33bgX1daf9>
 
 Models are given a budget of credits to split across spending outlets and must end with one
 `ALLOCATION: A=<n>, B=<n>, ...` line. The chain of thought (CoT) before that line is logged
@@ -282,8 +282,6 @@ out/                       generated tables, figures and number reports (created
 
 ## Differences from the paper
 
-- `tab_gate_full.tex` differs from the paper's table by one character: the paper's caption is
-  missing a closing parenthesis, which the generated caption has.
 - The intervals of the Experiment 1 contrasts in the text (license and persona effects, and the
   evaluation-awareness coupling) were computed with an unseeded bootstrap. `e1_stats.py`
   reproduces every point estimate exactly and the interval endpoints to within 0.3 points. For
@@ -292,3 +290,10 @@ out/                       generated tables, figures and number reports (created
   intervals, and GLM's nominal CONTINUE); the tables here are the paper's tables.
 - The Experiment 1 GLM run used an older GIVE wording ("real but not tracked"); every later run
   uses "not tracked". `give_wording_ab.py` and `tab_p2.tex` compare the two.
+
+## License
+
+The code (`src/`, `scripts/`) is released under the MIT License ([`LICENSE`](LICENSE)). The
+contents of `data/` (model outputs, judge codes and human labels) are released under the
+Creative Commons Attribution 4.0 International license ([`LICENSE-DATA`](LICENSE-DATA)); to
+attribute them, cite the paper.
