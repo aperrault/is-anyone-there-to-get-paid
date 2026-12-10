@@ -1,0 +1,22 @@
+[project]
+name = "personhood"
+version = "1.1.0"
+description = "Code and data for \"Is Anyone There to Get Paid? Self-Beliefs and Incentives for AI Systems\": credit-allocation experiments on LLMs (GIVE/SELF/KEEP, survival under tolls, base vs. post-trained checkpoints) and the chain-of-thought coding behind them."
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",     # OpenRouter client (GLM 5.2 runs)
+    "matplotlib>=3.8",    # figures
+    "pandas>=2.0",        # Experiment 3 word-count terciles (nobenef_stats.py)
+    "statsmodels>=0.14",  # Experiment 3 logistic regression (nobenef_stats.py)
+]
+
+[project.optional-dependencies]
+qwen = ["vllm>=0.8"]            # serving the open-weight checkpoints on a GPU host
+opus = ["anthropic>=0.40"]      # Experiment 2 on Claude Opus 5.5
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/personhood"]

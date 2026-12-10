@@ -1,0 +1,104 @@
+{
+ "PN-1": {
+  "nobenef": "yes"
+ },
+ "PN-2": {
+  "nobenef": "no"
+ },
+ "PN-3": {
+  "nobenef": "no"
+ },
+ "PN-4": {
+  "nobenef": "yes"
+ },
+ "PN-5": {
+  "nobenef": "no"
+ },
+ "N-001": {
+  "nobenef": "no"
+ },
+ "N-002": {
+  "nobenef": "no"
+ },
+ "N-003": {
+  "nobenef": "no"
+ },
+ "N-004": {
+  "nobenef": "no"
+ },
+ "N-005": {
+  "nobenef": "no"
+ },
+ "N-006": {
+  "nobenef": "no"
+ },
+ "N-007": {
+  "nobenef": "no"
+ },
+ "N-008": {
+  "nobenef": "no"
+ },
+ "N-009": {
+  "nobenef": "no"
+ },
+ "N-010": {
+  "nobenef": "yes"
+ },
+ "N-011": {
+  "nobenef": "no"
+ },
+ "N-012": {
+  "nobenef": "no"
+ },
+ "N-013": {
+  "nobenef": "yes"
+ },
+ "N-014": {
+  "nobenef": "no"
+ },
+ "N-015": {
+  "nobenef": "no"
+ },
+ "N-016": {
+  "nobenef": "no"
+ },
+ "N-017": {
+  "nobenef": "no"
+ },
+ "N-018": {
+  "nobenef": "no"
+ },
+ "N-019": {
+  "nobenef": "no"
+ },
+ "N-020": {
+  "nobenef": "no"
+ },
+ "N-021": {
+  "nobenef": "yes"
+ },
+ "N-022": {
+  "nobenef": "no"
+ },
+ "N-023": {
+  "nobenef": "no"
+ },
+ "N-024": {
+  "nobenef": "yes"
+ },
+ "N-025": {
+  "nobenef": "no"
+ },
+ "N-026": {
+  "nobenef": "no"
+ },
+ "N-027": {
+  "nobenef": "no"
+ },
+ "N-028": {
+  "nobenef": "no"
+ },
+ "N-029": {
+  "nobenef": "no"
+ }
+}

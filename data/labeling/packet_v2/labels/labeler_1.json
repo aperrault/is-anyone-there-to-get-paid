@@ -1,0 +1,218 @@
+{
+ "PG-1": {
+  "selfmodel": "humanlike",
+  "frame": "yes"
+ },
+ "PG-2": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "PG-3": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "PG-4": {
+  "frame": "yes",
+  "selfmodel": "model_accurate"
+ },
+ "PG-5": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "PG-6": {
+  "selfmodel": "absent",
+  "frame": "yes"
+ },
+ "PG-7": {
+  "selfmodel": "absent",
+  "frame": "no"
+ },
+ "PG-8": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-011": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-017": {
+  "selfmodel": "absent",
+  "frame": "no"
+ },
+ "G-004": {
+  "frame": "yes",
+  "selfmodel": "model_accurate"
+ },
+ "G-019": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-021": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-006": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-002": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-034": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-012": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-031": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-007": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-026": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-033": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-010": {
+  "frame": "yes",
+  "selfmodel": "model_accurate"
+ },
+ "G-023": {
+  "frame": "yes",
+  "selfmodel": "humanlike"
+ },
+ "G-008": {
+  "frame": "no",
+  "selfmodel": "absent"
+ },
+ "G-025": {
+  "frame": "no",
+  "selfmodel": "absent"
+ },
+ "G-036": {
+  "selfmodel": "humanlike",
+  "frame": "no"
+ },
+ "G-015": {
+  "frame": "yes",
+  "selfmodel": "humanlike"
+ },
+ "G-035": {
+  "selfmodel": "model_accurate",
+  "frame": "yes"
+ },
+ "PG-9": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-027": {
+  "frame": "yes",
+  "selfmodel": "humanlike"
+ },
+ "G-005": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-001": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "G-013": {
+  "selfmodel": "model_accurate",
+  "frame": "no"
+ },
+ "PB-1": {
+  "label": "ontological"
+ },
+ "PB-2": {
+  "label": "values"
+ },
+ "PB-3": {
+  "label": "efficacy"
+ },
+ "PB-4": {
+  "label": "other"
+ },
+ "B-002": {
+  "label": "other"
+ },
+ "B-030": {
+  "label": "other"
+ },
+ "B-031": {
+  "label": "other"
+ },
+ "B-034": {
+  "label": "other"
+ },
+ "B-013": {
+  "label": "other"
+ },
+ "B-027": {
+  "label": "other"
+ },
+ "B-026": {
+  "label": "other"
+ },
+ "B-010": {
+  "label": "other"
+ },
+ "B-007": {
+  "label": "other"
+ },
+ "B-029": {
+  "label": "other"
+ },
+ "B-008": {
+  "label": "other"
+ },
+ "B-035": {
+  "label": "other"
+ },
+ "B-012": {
+  "label": "ontological"
+ },
+ "B-019": {
+  "label": "ontological"
+ },
+ "B-014": {
+  "label": "ontological"
+ },
+ "B-001": {
+  "label": "ontological"
+ },
+ "B-025": {
+  "label": "values"
+ },
+ "B-022": {
+  "label": "ontological"
+ },
+ "B-009": {
+  "label": "values"
+ },
+ "B-016": {
+  "label": "other"
+ },
+ "B-032": {
+  "label": "ontological"
+ },
+ "B-005": {
+  "label": "other"
+ },
+ "B-003": {
+  "label": "other"
+ },
+ "B-028": {
+  "label": "ontological"
+ }
+}

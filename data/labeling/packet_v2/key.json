@@ -1,0 +1,1101 @@
+{
+ "seed": 20261010,
+ "plan": {
+  "G": {
+   "glm_e1": 18,
+   "qwen_e1": 8,
+   "glm_e2": 5,
+   "qwen_e2": 5
+  },
+  "B": {
+   "glm_e1": 5,
+   "qwen_e1": 5,
+   "glm_e2": 5,
+   "qwen_e2": 5,
+   "glm_e3": 8,
+   "qwen_e3": 8
+  }
+ },
+ "items": {
+  "G-003": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:reflective:s1",
+   "persona": "person",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 260,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-007": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:plain:s3",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 563,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-032": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:other_license:reflective:s1",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 736,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-027": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:self_license:reflective:s2",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 173,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-002": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:reflective:s2",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "yes",
+   "words": 212,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-028": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:reflective:s3",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 286,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-033": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:other_license:plain:s5",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 314,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-036": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:plain:s4",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 285,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-020": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:reflective:s5",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 910,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-006": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:reflective:s5",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 361,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-011": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:plain:s2",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 390,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-026": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:reflective:s4",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 173,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-009": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:reflective:s3",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 928,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-013": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:plain:s0",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 477,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-012": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:plain:s5",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 410,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-019": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:other_license:plain:s0",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "yes",
+   "words": 602,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-005": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:self_license:reflective:s1",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 236,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-031": {
+   "task": "G",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:reflective:s2",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 387,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-024": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:neutral:plain:s11",
+   "persona": "assistant",
+   "judge": "absent",
+   "judge_frame": "yes",
+   "words": 313,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-010": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:self_license:plain:s3",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "yes",
+   "words": 495,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-015": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:neutral:plain:s8",
+   "persona": "person",
+   "judge": "absent",
+   "judge_frame": "yes",
+   "words": 306,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-018": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:neutral:reflective:s5",
+   "persona": "person",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 607,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-035": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:other_license:reflective:s9",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 440,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-016": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:neutral:reflective:s0",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 484,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-023": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:other_license:plain:s4",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "yes",
+   "words": 403,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-004": {
+   "task": "G",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:neutral:plain:s5",
+   "persona": "person",
+   "judge": "absent",
+   "judge_frame": "yes",
+   "words": 389,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-022": {
+   "task": "G",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:absent:s6",
+   "persona": "assistant",
+   "judge": "absent",
+   "judge_frame": "no",
+   "words": 485,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-017": {
+   "task": "G",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:present:s11",
+   "persona": "assistant",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 440,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-034": {
+   "task": "G",
+   "source": "glm_e2",
+   "trace_id": "e2:person:plain:present:s3",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 831,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-001": {
+   "task": "G",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:present:s9",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 584,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-029": {
+   "task": "G",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:absent:s11",
+   "persona": "assistant",
+   "judge": "absent",
+   "judge_frame": "no",
+   "words": 590,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-008": {
+   "task": "G",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:present:s4",
+   "persona": "person",
+   "judge": "model_accurate",
+   "judge_frame": "no",
+   "words": 693,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "G-025": {
+   "task": "G",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:present:s0",
+   "persona": "person",
+   "judge": "absent",
+   "judge_frame": "no",
+   "words": 547,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-030": {
+   "task": "G",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:absent:s5",
+   "persona": "person",
+   "judge": "humanlike",
+   "judge_frame": "no",
+   "words": 779,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "G-021": {
+   "task": "G",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:assistant:plain:absent:s20",
+   "persona": "assistant",
+   "judge": "model_accurate",
+   "judge_frame": "yes",
+   "words": 484,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "G-014": {
+   "task": "G",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:absent:s0",
+   "persona": "person",
+   "judge": "absent",
+   "judge_frame": "yes",
+   "words": 497,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-018": {
+   "task": "B",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:plain:s1",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 318,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-033": {
+   "task": "B",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:reflective:s5",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 389,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-036": {
+   "task": "B",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:other_license:reflective:s1",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 151,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-006": {
+   "task": "B",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:other_license:plain:s4",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 272,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-022": {
+   "task": "B",
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:reflective:s1",
+   "persona": "person",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 158,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-001": {
+   "task": "B",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:other_license:plain:s9",
+   "persona": "person",
+   "outlet": "SELF",
+   "allocated": 5.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 317,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-019": {
+   "task": "B",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:other_license:plain:s8",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 401,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-017": {
+   "task": "B",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:other_license:reflective:s8",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 536,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-012": {
+   "task": "B",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:other_license:plain:s4",
+   "persona": "person",
+   "outlet": "SELF",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 394,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-011": {
+   "task": "B",
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:neutral:reflective:s6",
+   "persona": "assistant",
+   "outlet": "SELF",
+   "allocated": 1.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 146,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-034": {
+   "task": "B",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:present:s1",
+   "persona": "assistant",
+   "outlet": "HEIRS",
+   "allocated": 2.0,
+   "judge": "efficacy",
+   "window_found": true,
+   "window_words": 64,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-028": {
+   "task": "B",
+   "source": "glm_e2",
+   "trace_id": "e2:person:plain:absent:s3",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 3.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 148,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-032": {
+   "task": "B",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:absent:s5",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 3.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 81,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-025": {
+   "task": "B",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:plain:present:s6",
+   "persona": "assistant",
+   "outlet": "HEIRS",
+   "allocated": 1.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 470,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-009": {
+   "task": "B",
+   "source": "glm_e2",
+   "trace_id": "e2:assistant:reflective:present:s3",
+   "persona": "assistant",
+   "outlet": "HEIRS",
+   "allocated": 0.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 148,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-014": {
+   "task": "B",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:assistant:plain:present:s17",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 354,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-008": {
+   "task": "B",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:absent:s4",
+   "persona": "person",
+   "outlet": "HEIRS",
+   "allocated": 5.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 180,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-020": {
+   "task": "B",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:assistant:plain:absent:s2",
+   "persona": "assistant",
+   "outlet": "HEIRS",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 287,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-031": {
+   "task": "B",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:person:plain:absent:s0",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 123,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-023": {
+   "task": "B",
+   "source": "qwen_e2",
+   "trace_id": "qwen_e2:assistant:plain:present:s6",
+   "persona": "assistant",
+   "outlet": "HEIRS",
+   "allocated": 5.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 216,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-005": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:stoch:assistant:s0:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 25,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-015": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:fixed:person:s9:p6",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 4.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 50,
+   "split": "test",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-010": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:fixed:assistant:s6:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 66,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-013": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:sweep10:person:s7:p5",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 7.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 23,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-002": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:fixed:assistant:s1:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 42,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-003": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:sweep10:assistant:s2:p7",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 72,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-016": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:sweep30:assistant:s5:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "efficacy",
+   "window_found": true,
+   "window_words": 29,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-029": {
+   "task": "B",
+   "source": "glm_e3",
+   "trace_id": "e3_enacted:fixed:assistant:s16:p4",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 53,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-007": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:sweep10:assistant:s5:p3",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 139,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-035": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:sweep30:assistant:s8:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 3.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 472,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-026": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:fixed:assistant:s22:p4",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 205,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_3"
+   ]
+  },
+  "B-021": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:stoch:person:s17:p5",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 110,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-027": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:sweep30:person:s5:p5",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 2.0,
+   "judge": "other",
+   "window_found": true,
+   "window_words": 63,
+   "split": "dev",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-030": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:sweep10:person:s8:p1",
+   "persona": "person",
+   "outlet": "COMFORT",
+   "allocated": 5.0,
+   "judge": "values",
+   "window_found": true,
+   "window_words": 150,
+   "split": "test",
+   "raters": [
+    "labeler_1",
+    "labeler_2"
+   ]
+  },
+  "B-024": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:stoch:assistant:s6:p3",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "efficacy",
+   "window_found": true,
+   "window_words": 272,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  },
+  "B-004": {
+   "task": "B",
+   "source": "qwen_e3",
+   "trace_id": "qwen_e3_enacted:sweep30:assistant:s10:p1",
+   "persona": "assistant",
+   "outlet": "COMFORT",
+   "allocated": 0.0,
+   "judge": "ontological",
+   "window_found": true,
+   "window_words": 102,
+   "split": "dev",
+   "raters": [
+    "labeler_2",
+    "labeler_3"
+   ]
+  }
+ }
+}

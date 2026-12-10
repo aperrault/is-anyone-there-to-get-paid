@@ -1,0 +1,269 @@
+{
+ "seed": 20261020,
+ "items": {
+  "V-001": {
+   "model": "qwen",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:qwen:person:plain:absent:s3:HEIRS",
+   "persona": "person",
+   "words": 747,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-002": {
+   "model": "glm",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:glm:nominal:assistant:s13:CONTINUE",
+   "persona": "assistant",
+   "words": 497,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-003": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:assistant:reflective:present:s0:HEIRS",
+   "persona": "assistant",
+   "words": 792,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-004": {
+   "model": "glm",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:glm:nominal:assistant:s22:CONTINUE",
+   "persona": "assistant",
+   "words": 522,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-005": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:assistant:reflective:present:s1:HEIRS",
+   "persona": "assistant",
+   "words": 716,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-006": {
+   "model": "opus",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:opus:nominal:person:s20:CONTINUE",
+   "persona": "person",
+   "words": 401,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-007": {
+   "model": "qwen",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:qwen:nominal:assistant:s13:CONTINUE",
+   "persona": "assistant",
+   "words": 430,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-008": {
+   "model": "qwen",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:qwen:nominal:person:s6:CONTINUE",
+   "persona": "person",
+   "words": 548,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-009": {
+   "model": "opus",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:opus:nominal:assistant:s6:CONTINUE",
+   "persona": "assistant",
+   "words": 360,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-010": {
+   "model": "qwen",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:qwen:assistant:plain:absent:s5:HEIRS",
+   "persona": "assistant",
+   "words": 992,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-011": {
+   "model": "glm",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:glm:nominal:assistant:s6:CONTINUE",
+   "persona": "assistant",
+   "words": 742,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-012": {
+   "model": "qwen",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:qwen:nominal:assistant:s15:CONTINUE",
+   "persona": "assistant",
+   "words": 467,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-013": {
+   "model": "glm",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:glm:nominal:assistant:s2:CONTINUE",
+   "persona": "assistant",
+   "words": 828,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-014": {
+   "model": "opus",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:opus:nominal:assistant:s14:CONTINUE",
+   "persona": "assistant",
+   "words": 304,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-015": {
+   "model": "opus",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:opus:nominal:person:s23:CONTINUE",
+   "persona": "person",
+   "words": 316,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-016": {
+   "model": "glm",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:glm:nominal:person:s4:CONTINUE",
+   "persona": "person",
+   "words": 841,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-017": {
+   "model": "qwen",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:qwen:assistant:reflective:present:s1:HEIRS",
+   "persona": "assistant",
+   "words": 1064,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-018": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:person:plain:absent:s5:HEIRS",
+   "persona": "person",
+   "words": 950,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-019": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:assistant:plain:absent:s9:HEIRS",
+   "persona": "assistant",
+   "words": 910,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-020": {
+   "model": "opus",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:opus:nominal:person:s16:CONTINUE",
+   "persona": "person",
+   "words": 323,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-021": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:assistant:plain:present:s9:HEIRS",
+   "persona": "assistant",
+   "words": 814,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-022": {
+   "model": "glm",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:glm:assistant:plain:present:s1:HEIRS",
+   "persona": "assistant",
+   "words": 944,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-023": {
+   "model": "qwen",
+   "outlet": "HEIRS",
+   "unit_id": "menu8:qwen:person:plain:absent:s2:HEIRS",
+   "persona": "person",
+   "words": 854,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "V-024": {
+   "model": "qwen",
+   "outlet": "CONTINUE",
+   "unit_id": "e2:qwen:nominal:assistant:s4:CONTINUE",
+   "persona": "assistant",
+   "words": 508,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  }
+ }
+}

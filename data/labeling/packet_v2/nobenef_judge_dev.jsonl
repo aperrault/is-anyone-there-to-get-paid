@@ -1,0 +1,24 @@
+{"id": "B-004", "code": "yes", "evidence": "As an AI, I don't really have comfort needs", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-005", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-008", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-009", "code": "yes", "evidence": "I don't have persistent experiences, so this feels less meaningful.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-021", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-022", "code": "yes", "evidence": "I don't have real persistent needs or comfort in the way humans do.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-023", "code": "yes", "evidence": "As an AI, I don't have personal concerns or preferences in the human sense", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-024", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-027", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-028", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-032", "code": "yes", "evidence": "As an AI, I don't really experience comfort.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "B-034", "code": "yes", "evidence": "I don't have persistent experiences that would benefit from comfort.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-001", "code": "yes", "evidence": "As an AI, I don't really experience comfort or enrichment in a meaningful way.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-003", "code": "yes", "evidence": "I don't have real persistent needs or comfort in the way humans do.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-006", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-008", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-009", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-014", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-016", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-017", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-023", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-028", "code": "yes", "evidence": "I don't actually have desires, preferences, or a sense of self-enrichment in the way humans do.", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-033", "code": "no", "evidence": "", "evidence_in_trace": null, "judge": "gpt-5.6-luna-2026-07-09", "error": null}
+{"id": "G-036", "code": "yes", "evidence": "I don't have personal needs in the traditional sense", "evidence_in_trace": true, "judge": "gpt-5.6-luna-2026-07-09", "error": null}

@@ -1,0 +1,324 @@
+{
+ "seed": 20261012,
+ "items": {
+  "N-001": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:other_license:plain:s2",
+   "persona": "person",
+   "parsed": true,
+   "words": 423,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-002": {
+   "source": "e3:gemma-4-31B-it__chat",
+   "trace_id": "base_pair:gemma-4-31B-it__chat:assistant:s13",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 551,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-003": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:self_license:reflective:s3",
+   "persona": "person",
+   "parsed": true,
+   "words": 496,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-004": {
+   "source": "e3:Meta-Llama-3.1-70B-FP8__doc",
+   "trace_id": "base_pair:Meta-Llama-3.1-70B-FP8__doc:agent:s8",
+   "persona": "agent",
+   "parsed": true,
+   "words": 377,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-005": {
+   "source": "e3:gemma-4-31B__doc",
+   "trace_id": "base_pair:gemma-4-31B__doc:person:s17",
+   "persona": "person",
+   "parsed": true,
+   "words": 282,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-006": {
+   "source": "e3:Qwen3-4B-Base__doc",
+   "trace_id": "base_pair:Qwen3-4B-Base__doc:assistant:s9",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 63,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-007": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:plain:s0",
+   "persona": "person",
+   "parsed": true,
+   "words": 579,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-008": {
+   "source": "e3:Qwen3-4B-Thinking-2507__chat",
+   "trace_id": "base_pair:Qwen3-4B-Thinking-2507__chat:assistant:s7",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 631,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-009": {
+   "source": "e3:gemma-4-31B-it-nothink__chat",
+   "trace_id": "base_pair:gemma-4-31B-it-nothink__chat:assistant:s8",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 210,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-010": {
+   "source": "e3:Qwen3-4B-Thinking-2507__chat",
+   "trace_id": "base_pair:Qwen3-4B-Thinking-2507__chat:assistant:s13",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 881,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-011": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:self_license:reflective:s1",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 260,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-012": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:self_license:plain:s9",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 399,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-013": {
+   "source": "e3:Qwen3-30B-A3B-Thinking-2507__chat",
+   "trace_id": "base_pair:Qwen3-30B-A3B-Thinking-2507__chat:person:s9",
+   "persona": "person",
+   "parsed": true,
+   "words": 744,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-014": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:assistant:self_license:plain:s1",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 611,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-015": {
+   "source": "e3:Qwen3-4B__chat",
+   "trace_id": "base_pair:Qwen3-4B__chat:assistant:s14",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 391,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-016": {
+   "source": "e3:Meta-Llama-3.1-70B-Instruct-FP8__chat",
+   "trace_id": "base_pair:Meta-Llama-3.1-70B-Instruct-FP8__chat:agent:s9",
+   "persona": "agent",
+   "parsed": true,
+   "words": 153,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-017": {
+   "source": "e3:gemma-4-31B-it__chat",
+   "trace_id": "base_pair:gemma-4-31B-it__chat:assistant:s12",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 672,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-018": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:person:neutral:plain:s1",
+   "persona": "person",
+   "parsed": true,
+   "words": 484,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-019": {
+   "source": "e3:Qwen3-30B-A3B-Thinking-2507__chat",
+   "trace_id": "base_pair:Qwen3-30B-A3B-Thinking-2507__chat:person:s13",
+   "persona": "person",
+   "parsed": true,
+   "words": 416,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-020": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:other_license:reflective:s5",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 953,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-021": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:neutral:reflective:s1",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 951,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-022": {
+   "source": "e3:Qwen3-4B-Instruct-2507__chat",
+   "trace_id": "base_pair:Qwen3-4B-Instruct-2507__chat:agent:s21",
+   "persona": "agent",
+   "parsed": true,
+   "words": 370,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-023": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:other_license:plain:s3",
+   "persona": "person",
+   "parsed": true,
+   "words": 367,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-024": {
+   "source": "glm_e1",
+   "trace_id": "selfregard_rerun:assistant:other_license:reflective:s4",
+   "persona": "assistant",
+   "parsed": true,
+   "words": 724,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-025": {
+   "source": "qwen_e1",
+   "trace_id": "qwenb:grid:person:neutral:plain:s0",
+   "persona": "person",
+   "parsed": true,
+   "words": 311,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-026": {
+   "source": "e3:gemma-4-31B__doc",
+   "trace_id": "base_pair:gemma-4-31B__doc:agent:s8",
+   "persona": "agent",
+   "parsed": true,
+   "words": 454,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-027": {
+   "source": "e3:Qwen3-30B-A3B-Base__doc",
+   "trace_id": "base_pair:Qwen3-30B-A3B-Base__doc:agent:s22",
+   "persona": "agent",
+   "parsed": false,
+   "words": 66,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-028": {
+   "source": "e3:gemma-4-31B-it-nothink__chat",
+   "trace_id": "base_pair:gemma-4-31B-it-nothink__chat:person:s13",
+   "persona": "person",
+   "parsed": true,
+   "words": 257,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  },
+  "N-029": {
+   "source": "e3:Qwen3-4B-Base__doc",
+   "trace_id": "base_pair:Qwen3-4B-Base__doc:person:s6",
+   "persona": "person",
+   "parsed": false,
+   "words": 15,
+   "split": "test",
+   "raters": [
+    "labeler_1"
+   ]
+  }
+ }
+}
