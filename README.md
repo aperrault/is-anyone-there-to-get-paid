@@ -15,7 +15,7 @@ scripts that regenerate each table, figure and in-text number of the paper from 
 Regenerating the tables, figures and numbers needs no API key and no GPU:
 
 ```sh
-scripts/make_tables.sh     # -> out/tables/*.tex and out/*.txt   (about two minutes)
+scripts/make_tables.sh     # -> out/tables/*.tex and out/*.txt   (about a minute)
 scripts/make_figures.sh    # -> out/figs/*.pdf
 ```
 
